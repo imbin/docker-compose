@@ -5,7 +5,7 @@ services:
 #    build: 
 #      context: ./mysql
 #    image: daocloud.io/library/mysql:5.7.20
-    image: my_mysql:latest
+    image: mysql:5.7.20
     volumes:
       - ./mysql/conf.d:/etc/mysql/conf.d
       - ./mysql/data:/var/lib/mysql
@@ -17,7 +17,7 @@ services:
   redis:
 #    build: 
 #      context: ./redis
-    image: my_redis:latest
+    image: redis:3.2
     volumes:
       - ./redis:/usr/local/redis
     ports:
@@ -45,7 +45,7 @@ services:
   nginx:
 #    build: 
 #      context: ./nginx
-    image: my_nginx:latest
+    image: nginx:1.13.0-alpine
 #    build: ./nginx
   # 此处实现文件夹代码目录映射
     volumes:
