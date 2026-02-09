@@ -1,6 +1,6 @@
 /ph*/logs/*.log
 /ph*/log/*.log
-
+nginx/logs/*.log
 .DS_Store
 
 hosts

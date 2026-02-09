@@ -36,7 +36,7 @@ services:
       - ./php72/etc/php/php.ini:/usr/local/etc/php/php.ini
       - ./php72/etc/php-fpm.conf:/usr/local/etc/php-fpm.conf
       - ./php72/etc/php-fpm.d/www.conf:/usr/local/etc/php-fpm.d/www.conf
-      - ./hosts:/etc/hosts
+#      - ./hosts:/etc/hosts
     links:
       - redis
       - mysql
